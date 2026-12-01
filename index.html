@@ -16,7 +16,7 @@
 <meta property="og:title" content="Michel Photography — Rugby, up close.">
 <meta property="og:description" content="Editorial rugby photography from the Northeast. 30-frame tournament dossiers, men's and women's 7s and 15s.">
 <meta property="og:url" content="https://jamesmichelphotography.com/">
-<meta property="og:image" content="og-image.png">
+<meta property="og:image" content="https://jamesmichelphotography.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Michel Photography — Rugby, up close. Editorial rugby photography from the Northeast.">
@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Michel Photography — Rugby, up close.">
 <meta name="twitter:description" content="Editorial rugby photography from the Northeast. 30-frame tournament dossiers.">
-<meta name="twitter:image" content="og-image.png">
+<meta name="twitter:image" content="https://jamesmichelphotography.com/og-image.png">
 <meta name="twitter:image:alt" content="Michel Photography — Rugby, up close.">
 
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230a0a0a'/><g transform='translate(16 16) rotate(-6)'><rect x='-10' y='-10' width='20' height='20' fill='none' stroke='%23f4f1ea' stroke-width='1.6'/><text x='0' y='5' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-weight='700' font-size='14' fill='%23f4f1ea'>M</text></g></svg>">
@@ -1054,12 +1054,17 @@ window.__TWEAKS = {
   .lb__main {
     position: relative;
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
     place-items: center;
+    min-height: 0;
     padding: 40px 100px;
     overflow: hidden;
   }
   .lb__img {
+    width: auto; height: auto;
     max-width: 100%; max-height: 100%;
+    min-width: 0; min-height: 0;
     object-fit: contain;
     box-shadow: 0 30px 80px rgba(0,0,0,0.6);
     opacity: 0;
@@ -1625,7 +1630,7 @@ window.__TWEAKS = {
     <h2 class="section__title">A ten-frame<br>reel.</h2>
     <div class="section__meta">
       Editor's picks<br>
-      From Saratoga ‘25
+      2025 – 2026
     </div>
   </header>
 
@@ -1633,10 +1638,15 @@ window.__TWEAKS = {
 
   <div class="grid grid--editorial" id="grid"></div>
 
-  <div class="work__cta">
+  <div class="work__cta" style="flex-direction:column;align-items:center;gap:16px">
     <a class="work__cta-link" href="saratoga-7s.html">
       <span class="work__cta-no">01 · Saratoga Sevens</span>
       <span class="work__cta-label">View the full 30-frame dossier</span>
+      <span class="work__cta-arrow">→</span>
+    </a>
+    <a class="work__cta-link" href="ny7s-2026.html">
+      <span class="work__cta-no">05 · New York 7s</span>
+      <span class="work__cta-label">New — all 116 frames from Randall's Island</span>
       <span class="work__cta-arrow">→</span>
     </a>
   </div>
@@ -1647,7 +1657,7 @@ window.__TWEAKS = {
     <div class="tournaments__no">§ 02 — Dossiers</div>
     <h2 class="tournaments__title">Fixtures.</h2>
     <div class="tournaments__meta">
-      03 Published<br>
+      07 Published<br>
       More to come
     </div>
   </header>
@@ -1709,6 +1719,48 @@ window.__TWEAKS = {
       </div>
       <div class="tournament__arrow">→</div>
     </a>
+    <a href="ny7s-2026.html" class="tournament">
+      <div class="tournament__no">No. 05</div>
+      <div class="tournament__title">
+        New York 7s
+        <small>2026</small>
+      </div>
+      <div class="tournament__desc">A full day of 7s on Randall's Island with Upstate 7s and Legion 7s — carries, rucks, lineouts, and team photos under the Hell Gate Bridge.</div>
+      <div class="tournament__meta">
+        <strong>116 Frames</strong>
+        Randall's Island, NYC<br>
+        Nov 28 2026
+      </div>
+      <div class="tournament__arrow">→</div>
+    </a>
+    <a href="ny7s-2026-memorial-training.html" class="tournament">
+      <div class="tournament__no">No. 06</div>
+      <div class="tournament__title">
+        Memorial &amp; Training
+        <small>2026</small>
+      </div>
+      <div class="tournament__desc">The day before NY 7s. Upstate 7s and Legion 7s lay a wreath and roses at the 9/11 Memorial, then train on Randall's Island.</div>
+      <div class="tournament__meta">
+        <strong>95 Frames</strong>
+        New York, NY<br>
+        Nov 27 2026
+      </div>
+      <div class="tournament__arrow">→</div>
+    </a>
+    <a href="ny7s-2026-jersey-ceremony.html" class="tournament">
+      <div class="tournament__no">No. 07</div>
+      <div class="tournament__title">
+        Jersey Ceremony
+        <small>2026</small>
+      </div>
+      <div class="tournament__desc">The night before NY 7s. Upstate 7s and Legion 7s players are called up one at a time to receive their numbered jerseys.</div>
+      <div class="tournament__meta">
+        <strong>42 Frames</strong>
+        New York, NY<br>
+        Nov 27 2026
+      </div>
+      <div class="tournament__arrow">→</div>
+    </a>
   </div>
 </section>
 
@@ -1741,7 +1793,7 @@ window.__TWEAKS = {
     <h2 class="section__title">How I work.</h2>
     <div class="section__meta">
       Availability<br>
-      Autumn 2026<br>
+      Spring 2027<br>
       <span style="color: var(--accent)">● Open</span>
     </div>
   </header>
@@ -1864,16 +1916,16 @@ window.__TWEAKS = {
 <script>
 // ==================== DATA ====================
 const PHOTOS = [
-  {src: 'images/saratoga/IMG_2593.webp', title: 'The Lineout', match: "Open Division · Lineout jump", date: 'Aug 2025', venue: 'Saratoga Springs, NY', cat: 'mens', tag: 'action'},
-  {src: 'images/saratoga/IMG_3738.webp', title: 'The Huddle', match: "Pre-match · Men's Open", date: 'Aug 2025', venue: 'Saratoga Springs, NY', cat: 'mens', tag: 'sideline'},
-  {src: 'images/saratoga/IMG_4408.webp', title: 'The Carry', match: "Women's Open · Breaking contact", date: 'Aug 2025', venue: 'Saratoga Springs, NY', cat: 'womens', tag: 'action'},
-  {src: 'images/saratoga/IMG_2264.webp', title: 'The Hit', match: "Men's Open · Try line", date: 'Aug 2025', venue: 'Saratoga Springs, NY', cat: 'mens', tag: 'action'},
-  {src: 'images/saratoga/IMG_4143.webp', title: 'The Step', match: "Men's Open · Sidestep", date: 'Aug 2025', venue: 'Saratoga Springs, NY', cat: 'mens', tag: 'action'},
-  {src: 'images/saratoga/IMG_4533.webp', title: 'Counter', match: "Women's · Open field", date: 'Aug 2025', venue: 'Saratoga Springs, NY', cat: 'womens', tag: 'action'},
-  {src: 'images/saratoga/IMG_4604.webp', title: 'Wide Left', match: "Women's Open · Winger finishing", date: 'Aug 2025', venue: 'Saratoga Springs, NY', cat: 'womens', tag: 'action'},
-  {src: 'images/saratoga/IMG_4382.webp', title: 'The Finish', match: "Women's · Approaching the line", date: 'Aug 2025', venue: 'Saratoga Springs, NY', cat: 'womens', tag: 'action'},
-  {src: 'images/saratoga/IMG_4853.webp', title: 'The Gap', match: "Men's Open · Finding space", date: 'Aug 2025', venue: 'Saratoga Springs, NY', cat: 'mens', tag: 'action'},
-  {src: 'images/saratoga/IMG_3835.webp', title: 'The Break', match: "Open Division · Counter attack", date: 'Aug 2025', venue: 'Saratoga Springs, NY', cat: 'mens', tag: 'action'},
+  {src: 'images/saratoga-albany/fixture/P1031861.webp', title: 'The Cup', match: 'Mayor\'s Cup · Saratoga celebrate with the trophy', date: 'May 2026', venue: 'Saratoga Rugby Grounds', cat: 'mens', tag: 'sideline', pos: '50% 40%'},
+  {src: 'images/ny7s-2026/tournament/ny7s-2026-104.webp', title: 'Last Light', match: 'New York 7s · Legion 7s carrier in the evening sun', date: 'Nov 2026', venue: 'Randall\'s Island, NYC', cat: 'mens', tag: 'action', pos: '0% 30%'},
+  {src: 'images/ny7s-2026/tournament/ny7s-2026-082.webp', title: 'Clear', match: 'New York 7s · Upstate 7s carrier breaks away', date: 'Nov 2026', venue: 'Randall\'s Island, NYC', cat: 'womens', tag: 'action', pos: '50% 20%'},
+  {src: 'images/sevens-2026/hero-carrier-break.webp', title: 'The Break', match: 'Summer Sevens · Women\'s premier, carrier breaks clear', date: 'Jul 2026', venue: 'Saratoga Springs, NY', cat: 'womens', tag: 'action', pos: '50% 40%'},
+  {src: 'images/ny7s-2026/tournament/ny7s-2026-007.webp', title: 'The Lift', match: 'New York 7s · Upstate 7s contest a lineout', date: 'Nov 2026', venue: 'Randall\'s Island, NYC', cat: 'womens', tag: 'action', pos: '50% 30%'},
+  {src: 'images/sevens-2026/strip-nine.webp', title: 'The Nine', match: 'Summer Sevens · Men\'s premier, scrum-half shields the ball', date: 'Jul 2026', venue: 'Saratoga Springs, NY', cat: 'mens', tag: 'action', pos: '50% 35%'},
+  {src: 'images/saratoga/IMG_4853.webp', title: 'Contact', match: 'Saratoga Sevens · Carrier meets the tackle', date: 'Aug 2025', venue: 'Saratoga Springs, NY', cat: 'womens', tag: 'action', pos: '50% 40%'},
+  {src: 'images/sevens-2026/strip-fend.webp', title: 'The Fend', match: 'Summer Sevens · Women\'s social, fend at full stride', date: 'Jul 2026', venue: 'Saratoga Springs, NY', cat: 'womens', tag: 'action', pos: '50% 40%'},
+  {src: 'images/saratoga-albany/fixture/P1031965.webp', title: 'Two and a Trophy', match: 'Mayor\'s Cup · Saratoga vs Albany, after the whistle', date: 'May 2026', venue: 'Saratoga Rugby Grounds', cat: 'mens', tag: 'sideline', pos: '50% 10%'},
+  {src: 'images/ny7s-2026/tournament/ny7s-2026-011.webp', title: 'Through the Tackle', match: 'New York 7s · Upstate 7s carrier rides a tackle', date: 'Nov 2026', venue: 'Randall\'s Island, NYC', cat: 'womens', tag: 'action', pos: '50% 30%'},
 ];
 
 // ==================== STATE ====================
@@ -1923,7 +1975,7 @@ function renderGrid(filter = 'all') {
     el.className = 'tile';
     el.dataset.idx = i;
     el.innerHTML = `
-      <img src="${p.src}" alt="${p.title} — ${p.match}" loading="lazy"/>
+      <img src="${p.src}" alt="${p.title} — ${p.match}" loading="lazy" style="object-position: ${p.pos || '50% 50%'}"/>
       <span class="tile__idx">${idx}</span>
     `;
     el.addEventListener('click', () => openLB(shown, i));
